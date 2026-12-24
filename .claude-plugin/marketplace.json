@@ -1,0 +1,14 @@
+{
+  "name": "laradumps",
+  "description": "The LaraDumps plugin for Claude Code.",
+  "owner": {
+    "name": "Luan Freitas"
+  },
+  "plugins": [
+    {
+      "name": "laradumps",
+      "source": "./",
+      "description": "Lets Claude read the dumps, logs, queries and slow requests that LaraDumps recorded from your Laravel app."
+    }
+  ]
+}

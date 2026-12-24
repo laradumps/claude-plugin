@@ -1,0 +1,16 @@
+{
+  "name": "laradumps",
+  "displayName": "LaraDumps",
+  "version": "0.1.0",
+  "description": "Lets Claude read the dumps, logs, queries and slow requests that LaraDumps recorded from your Laravel app, so it debugs from what really ran.",
+  "author": {
+    "name": "Luan Freitas",
+    "url": "https://github.com/luanfreitasdev"
+  },
+  "homepage": "https://laradumps.dev",
+  "repository": "https://github.com/laradumps/claude-plugin",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://laradumps.dev/debug/mcp-server.html",
+  "privacyPolicyUrl": "https://laradumps.dev/privacy.html"
+}

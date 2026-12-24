@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "laradumps": {
+      "type": "http",
+      "url": "http://127.0.0.1:${LARADUMPS_MCP_PORT:-3002}/mcp"
+    }
+  }
+}
