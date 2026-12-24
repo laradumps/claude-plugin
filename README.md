@@ -43,7 +43,7 @@ claude plugin install laradumps@laradumps --config mcp_url=http://127.0.0.1:3010
 
 ## Privacy
 
-The server listens on `127.0.0.1` only. What its tools return becomes part of your conversation with Claude, so it leaves your machine like any other text you send to Claude. Values under keys such as `password`, `token`, `secret`, `cookie` and `authorization` are hidden first. See the [LaraDumps privacy policy](https://laradumps.dev/privacy.html).
+The server listens on `127.0.0.1` only. What its tools return becomes part of your conversation with Claude, so it leaves your machine like any other text you send to Claude. Values under keys such as `password`, `token`, `secret`, `cookie` and `authorization` are hidden first; other values are not. See the [LaraDumps privacy policy](https://v5.laradumps.dev/privacy).
 
 ## License
 

@@ -12,7 +12,7 @@
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://v5.laradumps.dev/debug/mcp-server",
-  "privacyPolicyUrl": "https://laradumps.dev/privacy.html",
+  "privacyPolicyUrl": "https://v5.laradumps.dev/privacy",
   "userConfig": {
     "mcp_url": {
       "type": "string",
