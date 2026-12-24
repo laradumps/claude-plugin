@@ -10,7 +10,7 @@ The plugin has two parts:
 ## Requirements
 
 - The LaraDumps desktop app, `5.0.0-beta.24` or later, open on the same machine. Its MCP server is on by default.
-- `laradumps/laradumps` v5 in your Laravel project, with `APP_DEBUG=true` for Lens.
+- `laradumps/laradumps` 6.x in your Laravel project, with `APP_DEBUG=true` for Lens. See [Installation](https://v5.laradumps.dev/get-started/installation).
 
 ## Install
 
