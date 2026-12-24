@@ -23,10 +23,16 @@ Open LaraDumps, start a new Claude Code session and ask, for example, "What did 
 
 ## Change the port
 
-The plugin connects to port `3002`. If you chose another port in **Settings → MCP Server**, set `LARADUMPS_MCP_PORT` before you start Claude Code:
+The plugin connects to `http://127.0.0.1:3002/mcp`, so with the default port there is nothing to set. If you chose another port in **Settings → MCP Server**, run this in Claude Code and change the port in the URL:
+
+```text
+/plugin configure laradumps@laradumps
+```
+
+You can also set it when you install:
 
 ```bash
-export LARADUMPS_MCP_PORT=3010
+claude plugin install laradumps@laradumps --config mcp_url=http://127.0.0.1:3010/mcp
 ```
 
 ## Troubleshooting

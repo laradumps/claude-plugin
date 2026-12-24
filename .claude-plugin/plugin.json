@@ -12,5 +12,13 @@
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://laradumps.dev/debug/mcp-server.html",
-  "privacyPolicyUrl": "https://laradumps.dev/privacy.html"
+  "privacyPolicyUrl": "https://laradumps.dev/privacy.html",
+  "userConfig": {
+    "mcp_url": {
+      "type": "string",
+      "title": "LaraDumps MCP URL",
+      "description": "Address of the MCP server in the LaraDumps app. Change the port only if you changed it in Settings, MCP Server.",
+      "default": "http://127.0.0.1:3002/mcp"
+    }
+  }
 }
